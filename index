@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bajrang Bali Hanuman</title>
+    <style>
+        /* General Body and Container Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9; 
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card-container {
+            width: 100%;
+            max-width: 400px; 
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Header Styling */
+        .header { margin-bottom: 20px; }
+        .icon-prayer { font-size: 40px; margin-bottom: 10px; }
+        .title { color: #d9534f; font-size: 28px; font-weight: bold; line-height: 1.1; margin: 0; }
+        .subtitle { color: #d9534f; font-size: 28px; font-weight: bold; margin-top: -10px; }
+        .link-text { color: #007bff; font-size: 14px; margin-top: 5px; display: block; text-decoration: none; }
+
+        /* --- SWEETS SHOP GROUP CONTAINER STYLING --- */
+        .sweets-group {
+            background-color: #f9f9f9; /* Light background to visually group the elements */
+            border-radius: 10px;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+
+        /* Button Styling */
+        .button {
+            display: block;
+            width: 90%; /* Adjusted for padding/margins inside the group */
+            padding: 15px 10px;
+            margin: 15px auto; /* Centers the button inside the group */
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+            transition: background-color 0.3s;
+        }
+
+        .sweets-button {
+            background-color: #5cb85c; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .temple-button {
+            background-color: #007bff; 
+        }
+
+        .info-text {
+            font-size: 12px;
+            color: #666;
+            margin-top: -10px;
+            margin-bottom: 10px; /* Reduced margin */
+        }
+
+        /* Offer/Detail Section Styling */
+        .details-section {
+            margin: 20px 0;
+            text-align: left;
+            padding: 0 10px;
+            font-size: 14px;
+        }
+        
+        .detail-line {
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        /* Sweet Pairing Section Styling (Unchanged) */
+        .pairing-section {
+            background-color: #fffbe6; 
+            border: 1px solid #f0ad4e;
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .pairing-header { color: #f0ad4e; font-weight: bold; font-size: 16px; margin-bottom: 10px; }
+        .custom-label { display: block; font-weight: bold; margin-bottom: 10px; font-size: 16px; color: #333; }
+        .dropdown-label { display: block; margin-bottom: 5px; font-size: 14px; color: #333; }
+        .sweet-select {
+            width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ccc; font-size: 16px;
+            -webkit-appearance: none; -moz-appearance: none; appearance: none;
+            background: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#333" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>') no-repeat right 10px center;
+            background-size: 12px; cursor: pointer;
+        }
+        
+        /* Contact Section Styling */
+        .contact-us {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .contact-header { font-weight: bold; font-size: 18px; margin-bottom: 15px; color: #333; }
+        .contact-detail { margin: 10px 0; font-size: 14px; color: #333; }
+        .contact-detail span { font-weight: normal; color: #333; }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        
+        <div class="header">
+            <div class="icon-prayer">🙏</div>
+            <p class="title">BAJRANG BALI</p>
+            <p class="subtitle">HANUMAN</p>
+            <a href="#" class="link-text">link</a>
+        </div>
+        
+        <div class="sweets-group">
+            <a href="#" class="button sweets-button">
+                <span style="font-size: 18px; margin-right: 10px;">🍬</span>
+                WELCOME TO AVISHEK SWEETS SHOP
+            </a>
+
+            <button id="temple-button" class="button temple-button">
+                <span style="font-size: 18px; margin-right: 10px;">🕉️</span>
+                CLICK HERE
+            </button>
+
+            <p class="info-text">Click here to view our full menu and shop details!</p>
+        </div>
+        
+        <div class="details-section">
+            <div class="detail-line">✨ **A-one Quality** Sweets</div>
+            <div class="detail-line">🏠 Made by **Traditional Method**</div>
+            <div class="detail-line">💰 **Very Low Prices** (See Scorecard)</div>
+        </div>
+
+        <div id="sweet-pairing-section" class="pairing-section" style="display: none;">
+            <div class="pairing-header">✨ Sweet Pairing Suggestion</div>
+            <label for="sweet-craving" class="custom-label">Which sweets you want choose</label>
+            <label for="sweet-craving" class="dropdown-label">WHICH SWEETS YOU WANT -?</label>
+            <select id="sweet-craving" class="sweet-select">
+                <option>Besan Ladoo (Hanuman's Favorite)</option>
+                <option>Motichoor Ladoo</option>
+                <option>Imarti / Jalebi</option>
+                <option>Chana Gur (Gram and Jaggery)</option>
+                <option>Kesari Bhaat</option>
+                <option>Sugar Free Rasgulla</option>
+            </select>
+        </div>
+
+        <div class="contact-us">
+            <p class="contact-header">Contact Us</p>
+            <div class="contact-detail">
+                <span style="font-size: 16px; margin-right: 5px;">📧</span>
+                Email: abhishek334sah@bmsit.in
+            </div>
+            <div class="contact-detail">
+                <span style="font-size: 16px; margin-right: 5px;">📞</span>
+                Phone: 9821129884
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // The JavaScript to toggle the sweet pairing box remains the same and will work.
+        const templeButton = document.getElementById('temple-button');
+        const sweetPairing = document.getElementById('sweet-pairing-section');
+
+        templeButton.addEventListener('click', function() {
+            if (sweetPairing.style.display === 'none') {
+                sweetPairing.style.display = 'block';
+            } else {
+                sweetPairing.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+</html>
